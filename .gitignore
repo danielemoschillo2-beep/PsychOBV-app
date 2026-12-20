@@ -1,0 +1,23 @@
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# Simulator / device
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Segreti
+.env
+*.xcconfig.local
+Secrets.swift
