@@ -78,6 +78,14 @@ PsychOBV/PsychOBV/
 Open `PsychOBV/PsychOBV.xcodeproj` in Xcode and run on an iOS 17+ simulator. To build for a device, set your own
 signing team.
 
+## How it was built
+
+I built PsychOBV with [Claude Code](https://claude.com/claude-code), Anthropic's AI coding tool.
+I designed the product and made the decisions: what the app does and does not do, the engine's rules, the words,
+the screens, the colours. Claude Code wrote most of the code, one step at a time, after I approved each plan.
+I reviewed every step on the simulator, often with side-by-side boards of screens in light and dark mode.
+The test benches in `Debug/` are part of the same method: the AI writes, the benches check, I decide.
+
 ## Status
 
 The app works end to end on the simulator. Next: tests on a real iPhone, a pilot with a psychologist and a few of
@@ -127,6 +135,14 @@ Il colore dello sfondo è un'informazione, non una decorazione: dice a che punto
   novanta giorni col motore vero.
 
 Swift · SwiftUI · SwiftData · MVVM · iOS 17+. Si apre `PsychOBV/PsychOBV.xcodeproj` e si lancia su un simulatore.
+
+## Come è stata fatta
+
+Ho costruito PsychOBV con [Claude Code](https://claude.com/claude-code), lo strumento di Anthropic che scrive
+codice con l'IA. Il prodotto e le decisioni sono miei: cosa fa l'app e cosa no, le regole del motore, le parole,
+le schermate, i colori. Claude Code ha scritto gran parte del codice, un passo alla volta, dopo che avevo
+approvato il piano. Ogni passo l'ho guardato sul simulatore, spesso su tavole di schermate in chiaro e in scuro.
+I banchi di prova in `Debug/` fanno parte dello stesso metodo: l'IA scrive, i banchi controllano, io decido.
 
 ## Licenza
 
